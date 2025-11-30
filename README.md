@@ -3,7 +3,7 @@
 My official portfolio website designed to showcase my web development projects and technical skills. Built from scratch to demonstrate clean code practices, semantic HTML, and responsive design principles.
 
 ## 🚀 Live Demo
-[View My Portfolio Here](PASTE_YOUR_GITHUB_PAGES_LINK_HERE)
+[View My Portfolio Here](https://avanishsinghdev-svg.github.io/avanishdev/)
 
 ## 🛠 Tech Stack
 * **HTML5:** Semantic structure and layout.
